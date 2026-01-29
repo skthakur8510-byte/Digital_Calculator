@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script2.js"></script>
+  </head>
+  <body>
+    <div class="calculater">
+      <input type="text" placeholder="0" id="inputBox" readonly />
+      <div>
+        <button onclick="clr()" class="operator">AC</button>
+        <button onclick="del()" class="operator">DEL</button>
+        <button onclick="pick('%')" value="%" class="operator">%</button>
+        <button onclick="pick('/')" value="%" class="operator">/</button>
+      </div>
+      <div>
+        <button onclick="pick(7)" value="7">7</button>
+        <button onclick="pick(8)" value="8">8</button>
+        <button onclick="pick(9)" value="9">9</button>
+        <button onclick="pick('*')" value="*" class="operator">*</button>
+      </div>
+      <div>
+        <button onclick="pick(4)" value="4">4</button>
+        <button onclick="pick(5)" value="5">5</button>
+        <button onclick="pick(6)" value="6">6</button>
+        <button onclick="pick('-')" value="-" class="operator">-</button>
+      </div>
+
+      <div>
+        <button onclick="pick(1)" value="1">1</button>
+        <button onclick="pick(2)" value="2">2</button>
+        <button onclick="pick(3)" value="3">3</button>
+        <button onclick="pick('+')" value="+" class="operator">+</button>
+      </div>
+      <div>
+        <button onclick="pick('00')" value="00">00</button>
+        <button onclick="pick(0)" value="0">0</button>
+        <button onclick="pick('.')" value=".">.</button>
+        <button onclick="solve()" class="equalBtn">=</button>
+      </div>
+    </div>
+  </body>
+</html>
